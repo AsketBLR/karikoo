@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personalizuotos Karikatūros | Karikoo</title>
+  <meta name="description" content="Personalizuotos karikatūros dovanoms ir progoms. Greita, ryšku, su dėmesiu detalėms." />
+
+  <!-- Fonts (похожие по духу на Amatic/Cabin Sketch) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Cabin+Sketch:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Karikoo home">
+        <span class="brand-mark">Karikoo</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#how">Kaip užsakyti</a>
+        <a href="#pricing">Kainos</a>
+        <a href="#contacts">Kontaktai</a>
+        <a class="btn btn-primary" href="./order.html">Pateikti užsakymą</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="h1">
+            Jūsų prisiminimai,<br />
+            mūsų menas!
+          </h1>
+          <p class="lead">
+            Nustebinkite artimuosius personalizuota karikatūra bet kokiai progai!
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="./order.html">Pateikti užsakymą</a>
+            <a class="btn btn-ghost" href="#pricing">Peržiūrėti kainas</a>
+          </div>
+
+          <div class="hero-badges" aria-label="Highlights">
+            <span class="badge">Individualus požiūris</span>
+            <span class="badge">Dėmesys detalėms</span>
+            <span class="badge">Ryškus stilius</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!-- Замените на своё изображение -->
+          <img src="./assets/hero.jpg" alt="Karikoo karikatūrų pavyzdys" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- HAPPY CLIENTS -->
+    <section class="section">
+      <div class="container">
+        <h2 class="h2 center">Laimingi mūsų karikatūrų savininkai!</h2>
+        <div class="media-card">
+          <img src="./assets/happy_clients.jpg" alt="Klientų karikatūrų galerija" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-soft">
+      <div class="container">
+        <h2 class="h2">Apie mus</h2>
+        <p class="text">
+          Mūsų tikslas - teikti džiaugsmą ir dovanoti prisiminimus. Mes padėsime nustebinti unikaliomis karikatūromis
+          ir įgyvendinti drąsiausias Jūsų idėjas. Mūsų išskirtinumas – dėmesys detalėms ir individualus požiūris.
+        </p>
+      </div>
+    </section>
+
+    <!-- HOW TO ORDER -->
+    <section class="section" id="how">
+      <div class="container">
+        <h2 class="h2">Kaip pateikti užsakymą?</h2>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-icon">
+              <img src="./assets/step1.png" alt="" aria-hidden="true" loading="lazy" />
+            </div>
+            <div class="step-body">
+              <h3 class="h3">1. Pasirinkite kategoriją.</h3>
+              <p class="muted">Porai, šeimai, draugams, įmonėms, su augintiniais ir t.t.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-icon">
+              <img src="./assets/step2.png" alt="" aria-hidden="true" loading="lazy" />
+            </div>
+            <div class="step-body">
+              <h3 class="h3">2. Aprašykite idėją ir detales.</h3>
+              <p class="muted">Tema, aksesuarai, daiktai, emocija, fonas.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-icon">
+              <img src="./assets/step3.png" alt="" aria-hidden="true" loading="lazy" />
+            </div>
+            <div class="step-body">
+              <h3 class="h3">3. Nurodykite žmonių ir augintinių skaičių.</h3>
+              <p class="muted">Kaina priklauso nuo personažų skaičiaus.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <div class="step-icon">
+              <img src="./assets/step4.png" alt="" aria-hidden="true" loading="lazy" />
+            </div>
+            <div class="step-body">
+              <h3 class="h3">4. Įkelkite nuotraukas.</h3>
+              <p class="muted">Kuo geresnės nuotraukos — tuo tiksliau perteiksime bruožus.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="center mt-24">
+          <a class="btn btn-primary" href="./order.html">Pateikti užsakymą</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section section-soft" id="pricing">
+      <div class="container">
+        <h2 class="h2">Paketai ir papildomos paslaugos</h2>
+        <p class="text">Kainos už 1 personažo karikatūrą:</p>
+
+        <div class="price-table" role="region" aria-label="Karikatūrų kainos">
+          <div class="price-row price-head">
+            <div class="price-cell head">Personažų skaičius</div>
+            <div class="price-cell head">Be fono</div>
+            <div class="price-cell head accent">Su fonu</div>
+          </div>
+
+          <div class="price-row">
+            <div class="price-cell key">1</div><div class="price-cell">30€</div><div class="price-cell">45€</div>
+          </div>
+          <div class="price-row">
+            <div class="price-cell key">2</div><div class="price-cell">50€</div><div class="price-cell">65€</div>
+          </div>
+          <div class="price-row">
+            <div class="price-cell key">3</div><div class="price-cell">70€</div><div class="price-cell">85€</div>
+          </div>
+          <div class="price-row">
+            <div class="price-cell key">4</div><div class="price-cell">90€</div><div class="price-cell">105€</div>
+          </div>
+          <div class="price-row">
+            <div class="price-cell key">5</div><div class="price-cell">110€</div><div class="price-cell">125€</div>
+          </div>
+        </div>
+
+        <div class="callouts">
+          <div class="callout">
+            <h3 class="h3">10% nuolaida</h3>
+            <p class="muted">Užsakant karikatūrą su daugiau nei 5 personažais!</p>
+          </div>
+
+          <div class="callout">
+            <h3 class="h3">Spauda ir rėminimas su nuolaida!</h3>
+            <p class="muted">
+              Užsakę Karikoo karikatūrą, galite pasinaudoti mūsų partnerių pasiūlymu – 15 % nuolaida spaudai ir rėminimo paslaugoms!
+              Siunčiame visoje Lietuvoje! Dėl detalių kreipkitės asmeniškai – patarsime ir padėsime išsirinkti.
+            </p>
+          </div>
+
+          <div class="callout warning">
+            <h3 class="h3">Svarbu!</h3>
+            <p class="muted">
+              Kiekviena karikatūra piešiama individualiai. Piešimas užtrunka nuo 3 iki 7 d.d., priklausomai nuo sudėtingumo ir darbo krūvio.
+              Jei užsakymas skubus — susisiekite, pasiūlysime pagreitintą variantą.
+            </p>
+          </div>
+        </div>
+
+        <div class="center mt-24">
+          <a class="btn btn-primary" href="./order.html">Pateikti užsakymą</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2 class="h2">Susisiekite su mumis!</h2>
+        <p class="text">
+          Jei turite klausimų dėl karikatūros užsakymo, parašykite el. paštu — mielai padėsime.
+        </p>
+
+        <div class="contact-card">
+          <div>
+            <div class="muted">El. paštas</div>
+            <a class="contact-link" href="mailto:karikoo.info@gmail.com">karikoo.info@gmail.com</a>
+          </div>
+
+          <div class="social">
+            <a class="social-link" href="#" aria-label="Instagram">
+              <img src="./assets/instagram.svg" alt="" aria-hidden="true" />
+            </a>
+            <a class="social-link" href="#" aria-label="Facebook">
+              <img src="./assets/facebook.svg" alt="" aria-hidden="true" />
+            </a>
+            <a class="social-link" href="#" aria-label="TikTok">
+              <img src="./assets/tiktok.svg" alt="" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        <p class="center muted mt-24">
+          Tapkite šios galerijos dalimi! Užsisakykite karikatūrą ir prisijunkite prie mūsų laimingų klientų!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="muted">© <span id="year"></span> Karikoo</span>
+      <a class="muted" href="#main">Į viršų ↑</a>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Užsakymas | Karikoo</title>
+  <meta name="description" content="Kaip pateikti karikatūros užsakymą: klausimai, formatas, terminas, nuotraukos." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Cabin+Sketch:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Karikoo home">
+        <span class="brand-mark">Karikoo</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="./index.html#how">Kaip užsakyti</a>
+        <a href="./index.html#pricing">Kainos</a>
+        <a href="./index.html#contacts">Kontaktai</a>
+        <a class="btn btn-primary" href="mailto:karikoo.info@gmail.com?subject=Karikatūros%20užsakymas">Rašyti el. paštu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <h1 class="h1">Užsakymas</h1>
+
+      <div class="card">
+        <p class="text">
+          Norėdami pateikti užsakymą, prašome susisiekti su mumis el. paštu:
+          <a href="mailto:karikoo.info@gmail.com">karikoo.info@gmail.com</a>
+          atsakydami į klausimus:
+        </p>
+
+        <ol class="list">
+          <li>Kokia karikatūros tematika, personažų skaičius, pageidaujamas fonas?</li>
+          <li>Ar yra specifinių detalių, aksesuarų, daiktų, kurie turėtų būti pavaizduoti karikatūroje?</li>
+          <li>Kokio formato norėtumėte gauti karikatūrą (vertikalus, horizontalus, kvadratas)?</li>
+          <li>Patikslinkite kokiai datai reikalinga karikatūra.</li>
+          <li>Pridėkite žmonių, augintinių ir kitų svarbių detalių nuotraukas.</li>
+        </ol>
+
+        <p class="muted">
+          Jeigu nesate tikri, arba nežinote visų atsakymų — mes padėsime apsispręsti ir suteiksime konsultaciją.
+        </p>
+
+        <div class="row mt-16">
+          <a class="btn btn-primary" href="mailto:karikoo.info@gmail.com?subject=Karikatūros%20užsakymas">Rašyti el. paštu</a>
+          <a class="btn btn-ghost" href="./index.html#pricing">Peržiūrėti kainas</a>
+        </div>
+      </div>
+
+      <div class="callouts mt-24">
+        <div class="callout">
+          <h2 class="h2">10% nuolaida</h2>
+          <p class="muted">Užsakant karikatūrą 6 ir daugiau personažais!</p>
+        </div>
+
+        <div class="callout warning">
+          <h2 class="h2">Svarbu!</h2>
+          <p class="muted">
+            Piešimas užtrunka nuo 3 iki 7 d.d. Jei skubu — parašykite, aptarsime pagreitinimą.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="muted">© <span id="year"></span> Karikoo</span>
+      <a class="muted" href="./index.html">Į pagrindinį</a>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
